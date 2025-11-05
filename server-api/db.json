@@ -1,0 +1,14 @@
+{
+  "contacts": [
+    {
+      "id": "65062f53-cf46-4cf3-a085-16fdfd04d07c",
+      "name": "name test",
+      "email": "email.test@email.com"
+    },
+    {
+      "id": "337e11d0-d93f-4391-b518-6cc6941af339",
+      "name": "Strøke",
+      "email": "stroke@email.com"
+    }
+  ]
+}
